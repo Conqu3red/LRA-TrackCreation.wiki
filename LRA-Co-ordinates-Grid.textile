@@ -1,0 +1,7 @@
+json format (per line)
+[l_type, id, x1, y1, x2, y2, 0, false]
+l_type - line type (0=normal, 1=red, 2=green)
+id - unique line identefier
+x, y - coords of line points [line joins from point (x1,y1) to (x2,y2)]
+x decreases to the left and increases to the right
+y increases down and decreases as you go up.
